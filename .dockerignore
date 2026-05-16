@@ -1,0 +1,8 @@
+__pycache__
+.venv
+.git
+*.pyc
+*.log
+.env
+data/
+knowledge_base/__pycache__
